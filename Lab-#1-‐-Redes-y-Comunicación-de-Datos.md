@@ -31,4 +31,12 @@ Cada uno de los elementos y sus respectivas funciones dentro de la red fueron lo
 **Cable módem**
 * Este elemento es el encargado de conectar la red doméstica (LAN) a la red de internet (WAN) y al proveedor de servicios de internet. 
 
+### Tipos de Redes
+**Red LAN(Red de Área Local)**
+Esta red está limitada a un sector o espacio geográfico reducido como se podrían ver en casas, oficinas o campus universitarios. Están caracterizadas también por ofrecer una alta velocidad y baja latencia. En el caso de la actividad este tipo de red es evidente y esta formada por los dispositivos personales que están conectados al access point y el mismo router inalámbrico. 
+
+**Red WAN (Red de Área Amplia)**
+Estas redes abarcan distancias mucho mayores y son las que interconectan múltiples redes LAN, estas suelen utilizar infraestructura externa tales como satélites o fibra óptica. En esta actividad planteamos una conexión de red WAN entre el router inalámbrico, modem, nube y servidor de Netflix. Podemos ver como estamos permitiendo una comunicación de elementos fuera de una red local y también un acceso a internet.
+
+
 
