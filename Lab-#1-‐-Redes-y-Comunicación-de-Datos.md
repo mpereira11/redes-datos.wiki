@@ -33,6 +33,9 @@ Cada uno de los elementos y sus respectivas funciones dentro de la red fueron lo
 **Cable módem**
 * Este elemento es el encargado de conectar la red doméstica (LAN) a la red de internet (WAN) y al proveedor de servicios de internet. 
 
+**Servidor Netflix**
+* Este es el elemnto externo que proporciona el servicio de streaming. Al estar configurado con un DNS que resuelve la URL "netflix.com", los dispositivos dentro de la red pueden localizar y acceder sin necesidad de conocer la dirección IP específica del servidor.
+
 ### Tipos de Redes
 **Red LAN(Red de Área Local)**
 Esta red está limitada a un sector o espacio geográfico reducido como se podrían ver en casas, oficinas o campus universitarios. Están caracterizadas también por ofrecer una alta velocidad y baja latencia. En el caso de la actividad este tipo de red es evidente y esta formada por los dispositivos personales que están conectados al access point y el mismo router inalámbrico. 
