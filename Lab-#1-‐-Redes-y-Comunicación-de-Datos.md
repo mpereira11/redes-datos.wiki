@@ -8,7 +8,9 @@ Era necesario que esta red permitiera a esta familia acceder a la pagina web des
 ## Desarrollo de Solución
 A partir del objetivo del proyecto, se diseñó e implemento la siguiente red domestica como propuesta de solución para el problema planteado. 
 
-![image](https://github.com/user-attachments/assets/29e98b96-4fbe-4c30-8828-938b70ed0c62)
+
+![image](https://github.com/user-attachments/assets/62d794d5-c618-4c40-a958-dfb299285d5f)
+
 
 Para la creación de esta red se debió tener en cuenta cada uno de los elementos y dispositivos involucrados, los distintos tipos de redes que permiten la interconexión de los dispositivos, topología de red, arquitectura y servicios de red, y los modelos y protocolos pertinentes.
 
@@ -37,6 +39,11 @@ Esta red está limitada a un sector o espacio geográfico reducido como se podr�
 
 **Red WAN (Red de Área Amplia)**
 Estas redes abarcan distancias mucho mayores y son las que interconectan múltiples redes LAN, estas suelen utilizar infraestructura externa tales como satélites o fibra óptica. En esta actividad planteamos una conexión de red WAN entre el router inalámbrico, modem, nube y servidor de Netflix. Podemos ver como estamos permitiendo una comunicación de elementos fuera de una red local y también un acceso a internet.
+
+### Topología de red
+El tipo de topología que fue utilizada es una topología en estrella, donde los dispositivos personales (computadores y celulares) están conectados a un nodo central, en este caso, el access point que permite una distribución de conexión pareja y de manera eficiente. Esta topología se escogió debido a la facilidad que presenta en su administración y composición, además de que es la topología por excelencia para redes LAN diseñadas para hogares.
+
+
 
 
 
