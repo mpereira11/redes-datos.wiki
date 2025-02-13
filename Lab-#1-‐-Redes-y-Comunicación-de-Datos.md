@@ -7,3 +7,7 @@ Era necesario que esta red permitiera a esta familia acceder a la pagina web des
 
 ## Desarrollo de Solución
 A partir del objetivo del proyecto, se diseñó e implemento la siguiente red domestica como propuesta de solución para el problema planteado. 
+
+![image](https://github.com/user-attachments/assets/29e98b96-4fbe-4c30-8828-938b70ed0c62)
+
+Para la creación de esta red se debió tener en cuenta cada uno de los elementos y dispositivos involucrados, los distintos tipos de redes que permiten la interconexión de los dispositivos, topología de red, arquitectura y servicios de red, y los modelos y protocolos pertinentes.
