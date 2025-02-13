@@ -12,7 +12,7 @@ A partir del objetivo del proyecto, se diseñó e implemento la siguiente red do
 
 Para la creación de esta red se debió tener en cuenta cada uno de los elementos y dispositivos involucrados, los distintos tipos de redes que permiten la interconexión de los dispositivos, topología de red, arquitectura y servicios de red, y los modelos y protocolos pertinentes.
 
-# Elementos de la Red
+### Elementos de la Red
 Cada uno de los elementos y sus respectivas funciones dentro de la red fueron los siguientes:
  
 **Computadores y celulares personales**
