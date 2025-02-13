@@ -1,2 +1,6 @@
 # Desafío de la navegación por la red
 Sara Zuluaga, Carlos Montaña, Martin Pereira
+
+## Introducción
+El desafío propuesto en esta actividad de laboratorio fue llevado a cabo con la intención de implementar una red domestica dentro de un software simulado como _**Cisco Packet Tracer**_. El propósito principal de la red a crear era que permitiera a Anita Pérez y los miembros de su familia tener la posibilidad de navegar y acceder a servicios de navegación en línea tales como _**Netflix.com**_.
+Era necesario que esta red permitiera a esta familia acceder a la pagina web desde el navegador de cada uno de sus dispositivos personales sin inconvenientes dentro de un entorno local como lo es su propia vivienda, dentro de estos dispositivos personales se encuentran los computadores y los celulares de cada uno. 
