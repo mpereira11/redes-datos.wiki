@@ -14,36 +14,13 @@ Sara Zuluaga, Carlos Montaña, Martin Pereira
 ...
 
 ### Resultados de Configuración Y Verificación de Funcionamiento
-Cada uno de los elementos y sus respectivas funciones dentro de la red fueron los siguientes:
- 
-**Computadores y celulares personales**
-* Estos son cada uno de los dispositivos de los miembros de la familia dentro de la vivienda. El objetivo es que cada uno de ellos sea capaz de navegar a través del servicio de Netflix.com.
-
-* Estos dispositivos son conectador inalámbricamente a un Access Point instalado en un sector de la casa. Esto permite la creación de una topología de red tipo estrella y permite una mayor facilidad para la familia en cuanto al acceso y disminución de estructura física que podría estorbar tales como la conexión de cables.
-
-**Access point**
-* La función de este elemento de ampliar la cobertura de Wi-Fi dentro de la casa lo que permitirá que los dispositivos puedan recibir una señal fuerte y estable en distintos puntos de la vivienda. 
-
-* Es el punto central dentro de una topología tipo estrella entre el Access Point y todos los dispositivos personales.
-
-**Router inalámbrico**
-* Este dispositivo es un elemento o nodo central en la red que permitirá una buena distribución de trafico de datos y señales entre los dispositivos internos y conexión con el módem y posteriormente el proveedor de internet. Para su configuración, se ingresó al apartado GUI en el dispositivo y en la pestaña Wireless se le asignó un nombre a la red (MiCasita). Luego, en la pestaña Setup se dejó como dirección de IP la agregada por defecto (192.168.0.1) con una máscara de red 255.255.255.0 y se habilitó el protocolo DHCP para que así a cada dispositivo que se conecte a la red se le asigne una dirección de IP automáticamente, teniendo un rango de 192.168.0.100 a 192.168.0.149. Por último se agregó el DNS de la página de Cisco (208.67.220.220), la explicación del uso de este DNS se presenta en la información del "Servidor Netflix" más adelante. 
-
-**Cable módem**
-* Este elemento es el encargado de conectar la red doméstica (LAN) a la red de internet (WAN) y al proveedor de servicios de internet. 
-
-**Servidor Netflix**
-* . 
+...  
 
 ### Preguntas Formuladas
-**Red LAN(Red de Área Local)**
-Esta red está limitada a un sector o espacio geográfico reducido como se podrían ver en casas, oficinas o campus universitarios. Están caracterizadas también por ofrecer una alta velocidad y baja latencia. En el caso de la actividad este tipo de red es evidente y esta formada por los dispositivos personales que están conectados al access point y el mismo router inalámbrico. 
-
-**Red WAN (Red de Área Amplia)**
-Estas redes abarcan distancias mucho mayores y son las que interconectan múltiples redes LAN, estas suelen utilizar infraestructura externa tales como satélites o fibra óptica. En esta actividad planteamos una conexión de red WAN entre el router inalámbrico, modem, nube y servidor de Netflix. Podemos ver como estamos permitiendo una comunicación de elementos fuera de una red local y también un acceso a internet.
+...
 
 ### Sección de Resultados y Análisis
-El tipo de topología que fue utilizada es una topología en estrella, donde los dispositivos personales (computadores y celulares) están conectados a un nodo central, en este caso, el access point que permite una distribución de conexión pareja y de manera eficiente. Esta topología se escogió debido a la facilidad que presenta en su administración y composición, además de que es la topología por excelencia para redes LAN diseñadas para hogares.
+...
 
 ### Retos Presentados Durante el Desarrollo de la Práctica
 ...
