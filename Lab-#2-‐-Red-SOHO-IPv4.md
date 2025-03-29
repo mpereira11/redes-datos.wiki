@@ -66,6 +66,7 @@ Se requieren 4 VLANs para segmentar la red.
 ![image](https://github.com/user-attachments/assets/1f718fa5-f2e5-43c6-bc4d-96ce3ffc84f0)
 
 
+
 ![image](https://github.com/user-attachments/assets/a60bf473-7a12-4e5b-a5f2-70f359e2b618)
 
 ![image](https://github.com/user-attachments/assets/b054cd94-dc72-4f22-ba0f-eda80b675f79)
@@ -102,18 +103,24 @@ Se configuraron las VLAN en los switches mediante vlan database y se asignaron p
 -	Para validar conectividad entre dispositivos lo más recomendado es utilizar el comando ping (dirección del dispositivo a comprobar conexión). Verificación de STP con show spanning-tree.
 
 Conectividad PC1 a Smartphone (VLAN 30)
+
 ![image](https://github.com/user-attachments/assets/06f58e86-5944-417f-a461-aa48db9fa65c)
 
+
 Conectividad Tablet a su Gateway
+
 ![image](https://github.com/user-attachments/assets/c48de80b-e3ce-489f-9775-3c41ebb4ed5e)
 
+
 Conectividad PC3 a PC4 (172.24.4.11) y PC1 (172.24.0.10)
+
 ![image](https://github.com/user-attachments/assets/d9647998-e68b-4a36-8534-5596b9701810)
 
 -	Para verificar el correcto funcionamiento del STP podemos verificar por medio del comando show spanning-tree en cada uno de los switches involucrados.
 -	El switch SW3_Intranet fue asignado como puente raíz (root bridge).
 Esto se debe a que su Bridge ID coincide con el Root ID, y el mensaje "This bridge is the root" aparece en su salida del comando. Además, tiene la dirección MAC más baja entre los tres switches, lo que le dio ventaja cuando todos tienen la misma prioridad.
 -	Para comprobar la opción del telnet desde un pc a algunos de los switches debemos comprobar conectividad con ping y luego usar telnet lo que nos pedirá iniciar sesión al switch con la clave asignada de “cisco”. Para verificar que las VLAN hayan quedado correctamente creadas y configuradas debemos usar el comando show vlan brief.
+
 ![image](https://github.com/user-attachments/assets/b1b08ab6-5c2d-4414-9bfc-f71c21356b51)
 
 
@@ -129,8 +136,6 @@ Capturas de SmartPhone (VLAN 30) – Inalambrico, PC1 (VLAN 30), PC4 (VLAN 50)
 -	STP funciono correctamente, con SW3_Intranet como root bridge.
 -	Se pudo acceder a switches mediante Telnet.
 
-
-![image](https://github.com/user-attachments/assets/62d794d5-c618-4c40-a958-dfb299285d5f)
 
 ![image](https://github.com/user-attachments/assets/3488af32-b85f-48b0-bdfe-476b780fe341)
 
