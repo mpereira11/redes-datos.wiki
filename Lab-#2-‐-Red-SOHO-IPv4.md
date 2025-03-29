@@ -62,9 +62,15 @@ En toda la red se usarán direcciones privadas
 
 #2.    Diseño de la red:
 Se requieren 4 VLANs para segmentar la red.
---------tabla-----------
--------3 imagenes-------
 
+![image](https://github.com/user-attachments/assets/1f718fa5-f2e5-43c6-bc4d-96ce3ffc84f0)
+
+
+![image](https://github.com/user-attachments/assets/a60bf473-7a12-4e5b-a5f2-70f359e2b618)
+
+![image](https://github.com/user-attachments/assets/b054cd94-dc72-4f22-ba0f-eda80b675f79)
+
+![image](https://github.com/user-attachments/assets/192c453c-34e5-4932-bf5a-2318340726b0)
 
 #3.	Asignacion de direcciones IP:
 
@@ -75,7 +81,9 @@ Se utilizó asignación estática en los routers y servidores para mantener dire
 -       La asignación es dinámica (DHCP) en dispositivos finales como PCs, laptops y smartphones.
 
 Tabla de direccionamiento IP:
-----IMAGEN-----
+
+![image](https://github.com/user-attachments/assets/999a1a7e-b086-442b-aaa1-c2c399b6e22f)
+
 Para comprobar la asignación correcta de las direcciones IP en la topología de red debemos usar dos comandos básicos de TCP/IP. Para dispositivos como el router R_SOHO debemos usar show ip interface brief, De esta manera obtendremos información necesaria como direcciones ip y la interfaz con la que está vinculada. Y para dispositivos terminales de la red como lo puede ser el PC2 debemos usar el comando ipconfig, donde podremos ver información como la dirección ip del dispositivo, mascara y Gateway.
 
 #4.	Configuración de VLAN y DHCP:
@@ -85,25 +93,28 @@ Se configuraron las VLAN en los switches mediante vlan database y se asignaron p
 ### Resultados de Configuración Y Verificación de Funcionamiento
 
 -	Para verificar que las VLAN hayan quedado correctamente creadas y configuradas debemos usar el comando show vlan brief.
----DOS IMAGENES-----
+
+![image](https://github.com/user-attachments/assets/bfd33ef6-dc99-4b3b-8ad8-74d26e43316f)
+
+![image](https://github.com/user-attachments/assets/025fb0cc-112f-4754-ba33-453d2455c667)
 
 -	Uso de show ip interface brief en routers para verificar el direccionamiento.
 -	Para validar conectividad entre dispositivos lo más recomendado es utilizar el comando ping (dirección del dispositivo a comprobar conexión). Verificación de STP con show spanning-tree.
 
 Conectividad PC1 a Smartphone (VLAN 30)
----IMAGEN----
+![image](https://github.com/user-attachments/assets/06f58e86-5944-417f-a461-aa48db9fa65c)
 
 Conectividad Tablet a su Gateway
-----IMAGEN-----
+![image](https://github.com/user-attachments/assets/c48de80b-e3ce-489f-9775-3c41ebb4ed5e)
 
 Conectividad PC3 a PC4 (172.24.4.11) y PC1 (172.24.0.10)
----IMAGEN----
+![image](https://github.com/user-attachments/assets/d9647998-e68b-4a36-8534-5596b9701810)
 
 -	Para verificar el correcto funcionamiento del STP podemos verificar por medio del comando show spanning-tree en cada uno de los switches involucrados.
 -	El switch SW3_Intranet fue asignado como puente raíz (root bridge).
 Esto se debe a que su Bridge ID coincide con el Root ID, y el mensaje "This bridge is the root" aparece en su salida del comando. Además, tiene la dirección MAC más baja entre los tres switches, lo que le dio ventaja cuando todos tienen la misma prioridad.
 -	Para comprobar la opción del telnet desde un pc a algunos de los switches debemos comprobar conectividad con ping y luego usar telnet lo que nos pedirá iniciar sesión al switch con la clave asignada de “cisco”. Para verificar que las VLAN hayan quedado correctamente creadas y configuradas debemos usar el comando show vlan brief.
-----IMAGEN-----
+![image](https://github.com/user-attachments/assets/b1b08ab6-5c2d-4414-9bfc-f71c21356b51)
 
 
 ###Resultados y análisis:
@@ -111,7 +122,8 @@ Esto se debe a que su Bridge ID coincide con el Root ID, y el mensaje "This brid
 -	La asignación de direcciones IP fue correcta.
 -	Se verifico la conectividad entre dispositivos dentro de la misma VLAN y entre VLANs.
 Capturas de SmartPhone (VLAN 30) – Inalambrico, PC1 (VLAN 30), PC4 (VLAN 50)
----TRES IMAGENES----
+
+![image](https://github.com/user-attachments/assets/e182cff8-f839-4745-b91e-de6d64e385e7)
 
 -	Se implemento routing estático por limitación de tiempo.
 -	STP funciono correctamente, con SW3_Intranet como root bridge.
@@ -120,10 +132,9 @@ Capturas de SmartPhone (VLAN 30) – Inalambrico, PC1 (VLAN 30), PC4 (VLAN 50)
 
 ![image](https://github.com/user-attachments/assets/62d794d5-c618-4c40-a958-dfb299285d5f)
 
-...  
+![image](https://github.com/user-attachments/assets/3488af32-b85f-48b0-bdfe-476b780fe341)
 
-### Preguntas Formuladas
-...
+![image](https://github.com/user-attachments/assets/11901e60-3121-413f-94b6-3b63a0d59387)
 
 
 ### Retos Presentados Durante el Desarrollo de la Práctica
