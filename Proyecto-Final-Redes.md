@@ -40,18 +40,18 @@ En esta topología se agrupan dispositivos por áreas funcionales (VLANs) y se i
 
 ### Servicios y Configuraciones
 **Esquema de Direccionamiento IPv4 e IPv6**
-Se diseñó un esquema dual-stack que permite la coexistencia y transición entre IPv4 e IPv6. Donde para IPv4 se utilizaron bloques privados con segmentación por VLAN (subneteo) y direcciones estáticas o dinámicas según el rol del dispositivo. Y para IPv6 se aplicaron prefijos específicos por segmento de red con asignación automática mediante SLAAC (Stateless Address Autoconfiguration) y DHCPv6 donde fue necesario.
+* Se diseñó un esquema dual-stack que permite la coexistencia y transición entre IPv4 e IPv6. Donde para IPv4 se utilizaron bloques privados con segmentación por VLAN (subneteo) y direcciones estáticas o dinámicas según el rol del dispositivo. Y para IPv6 se aplicaron prefijos específicos por segmento de red con asignación automática mediante SLAAC (Stateless Address Autoconfiguration) y DHCPv6 donde fue necesario.
 
 **VLANs y Troncales**
-Se implementó una segmentación lógica de la red mediante VLANs, lo que permitió separar grupos de usuarios por funciones, aumentar la seguridad interna y reducir el dominio de broadcast.
+* Se implementó una segmentación lógica de la red mediante VLANs, lo que permitió separar grupos de usuarios por funciones, aumentar la seguridad interna y reducir el dominio de broadcast.
 
 **Enrutamiento Inter-VLAN**
-Se hizo uso de protocolos como:
-* OSPFv2: Es un protocolo de enrutamiento de estado de enlace diseñado para redes IPv4 que calcula la ruta más corta usando el algoritmo de Dijkstra y también organiza la red en áreas jerárquicas para mejorar el rendimiento y escalabilidad.
-* EIGRP: Es un protocolo de enrutamiento que usa características tanto de vector distancia como de estado de enlace y mantiene una tabla con las mejores rutas y rutas de respaldo.
+* Se hizo uso de protocolos como:
+- OSPFv2: Es un protocolo de enrutamiento de estado de enlace diseñado para redes IPv4 que calcula la ruta más corta usando el algoritmo de Dijkstra y también organiza la red en áreas jerárquicas para mejorar el rendimiento y escalabilidad.
+- EIGRP: Es un protocolo de enrutamiento que usa características tanto de vector distancia como de estado de enlace y mantiene una tabla con las mejores rutas y rutas de respaldo.
 
 **Listas de Control de Acceso (ACLs)**
-Se configuraron para controlar el acceso a servicios según la ubicación y el perfil del usuario. Se impusieron restricciones como que los usuarios internos en Bogotá solo pueden acceder al servidor web por HTTPS (puerto 443) y los invitados acceden únicamente por HTTP (puerto 80). De esta forma, en Madrid los usuarios internos también acceden por HTTPS, y los invitados solo por HTTP.
+* Se configuraron para controlar el acceso a servicios según la ubicación y el perfil del usuario. Se impusieron restricciones como que los usuarios internos en Bogotá solo pueden acceder al servidor web por HTTPS (puerto 443) y los invitados acceden únicamente por HTTP (puerto 80). De esta forma, en Madrid los usuarios internos también acceden por HTTPS, y los invitados solo por HTTP.
 
 
 
