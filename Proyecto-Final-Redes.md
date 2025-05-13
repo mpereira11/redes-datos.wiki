@@ -7,7 +7,7 @@ Para la culminación del curso de Redes y Comunicación de Datos, se trabajó en
 El escenario propuesto abarca una empresa con oficinas en Bogotá y Madrid, que deben estar interconectadas de forma eficiente y segura a través de una red WAN. El desafío era que la red soportara servicios críticos como HTTP/HTTPS, DNS, SNMP, VPN IPsec y mecanismos para la transición hacia IPv6. Además de permitir el monitoreo en tiempo real de los empleados mediante tecnología Bluetooth y aplicaciones desarrolladas sobre sockets TCP.
 
 ## Desarrollo de Solución
-Topología utilizada
+En esta topología se agrupan dispositivos por áreas funcionales (VLANs) y se interconectan por switches de capa 2 y 3. Se establecen enlaces troncales IEEE 802.1Q para permitir la comunicación inter-VLAN, y se utilizaron protocolos como OSPF y EIGRP para el enrutamiento dinámico y su redistribución.
 
 
 ![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10Gd80k4r6FEKHs7uGLg6SDibp58mlxcOJnPN2X)
@@ -38,15 +38,23 @@ Topología utilizada
 **PCs**
 * Estos dispositivos representan a los usuarios finales. El PC4 en la sede de Bogotá, ejecuta la aplicación Tracker App, que simula la detección de beacons BLE (Bluetooth Low Energy) y el envío de datos por sockets TCP. Y el PC7 en la sede de Madrid, ejecuta la Tracker Dashboard, que visualiza la ubicación y nivel de actividad de los empleados.
 
-### Tipos de Redes
-**Red LAN(Red de Área Local)**
-Esta red está limitada a un sector o espacio geográfico reducido como se podrían ver en casas, oficinas o campus universitarios. Están caracterizadas también por ofrecer una alta velocidad y baja latencia. En el caso de la actividad este tipo de red es evidente y esta formada por los dispositivos personales que están conectados al access point y el mismo router inalámbrico. 
+### Servicios y Configuraciones
+**Esquema de Direccionamiento IPv4 e IPv6**
+Se diseñó un esquema dual-stack que permite la coexistencia y transición entre IPv4 e IPv6. Donde para IPv4 se utilizaron bloques privados con segmentación por VLAN (subneteo) y direcciones estáticas o dinámicas según el rol del dispositivo. Y para IPv6 se aplicaron prefijos específicos por segmento de red con asignación automática mediante SLAAC (Stateless Address Autoconfiguration) y DHCPv6 donde fue necesario.
 
-**Red WAN (Red de Área Amplia)**
-Estas redes abarcan distancias mucho mayores y son las que interconectan múltiples redes LAN, estas suelen utilizar infraestructura externa tales como satélites o fibra óptica. En esta actividad planteamos una conexión de red WAN entre el router inalámbrico, modem, nube y servidor de Netflix. Podemos ver como estamos permitiendo una comunicación de elementos fuera de una red local y también un acceso a internet.
+**VLANs y Troncales**
+Se implementó una segmentación lógica de la red mediante VLANs, lo que permitió separar grupos de usuarios por funciones, aumentar la seguridad interna y reducir el dominio de broadcast.
 
-### Topología de red
-El tipo de topología que fue utilizada es una topología en estrella, donde los dispositivos personales (computadores y celulares) están conectados a un nodo central, en este caso, el access point que permite una distribución de conexión pareja y de manera eficiente. Esta topología se escogió debido a la facilidad que presenta en su administración y composición, además de que es la topología por excelencia para redes LAN diseñadas para hogares.
+**Enrutamiento Inter-VLAN**
+Se hizo uso de protocolos como:
+* OSPFv2: Es un protocolo de enrutamiento de estado de enlace diseñado para redes IPv4 que calcula la ruta más corta usando el algoritmo de Dijkstra y también organiza la red en áreas jerárquicas para mejorar el rendimiento y escalabilidad.
+* EIGRP: Es un protocolo de enrutamiento que usa características tanto de vector distancia como de estado de enlace y mantiene una tabla con las mejores rutas y rutas de respaldo.
+
+**Listas de Control de Acceso (ACLs)**
+Se configuraron para controlar el acceso a servicios según la ubicación y el perfil del usuario. Se impusieron restricciones como que los usuarios internos en Bogotá solo pueden acceder al servidor web por HTTPS (puerto 443) y los invitados acceden únicamente por HTTP (puerto 80). De esta forma, en Madrid los usuarios internos también acceden por HTTPS, y los invitados solo por HTTP.
+
+
+
 
 
 
