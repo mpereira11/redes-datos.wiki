@@ -10,7 +10,7 @@ El escenario propuesto abarca una empresa con oficinas en Bogotá y Madrid, que 
 A partir del objetivo del proyecto, se diseñó e implemento la siguiente red domestica como propuesta de solución para el problema planteado. 
 
 
-![image](https://github.com/user-attachments/assets/62d794d5-c618-4c40-a958-dfb299285d5f)
+![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10Gd80k4r6FEKHs7uGLg6SDibp58mlxcOJnPN2X)
 
 
 Para la creación de esta red se debió tener en cuenta cada uno de los elementos y dispositivos involucrados, los distintos tipos de redes que permiten la interconexión de los dispositivos, topología de red, arquitectura y servicios de red, y los modelos y protocolos pertinentes.
