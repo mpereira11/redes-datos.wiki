@@ -221,7 +221,17 @@ Se configuraron para controlar el acceso a servicios según la ubicación y el p
 
 # Problematicas presentadas
 
+Durante el desarrollo del proyecto se presentaron diversas dificultades técnicas y de tiempo que impactaron el cumplimiento completo de algunos requerimientos:
 
+* **Asignación de direcciones IPv6 en Intranet BOG:** Inicialmente se intentó configurar la asignación automática mediante un servidor DHCPv6 dedicado. Sin embargo, debido a limitaciones de funcionamiento en Packet Tracer y errores de asignación en los dispositivos finales, se optó por realizar la configuración directamente desde el router R1_BOG utilizando pools locales y anuncios RA gestionados.
+
+* **Uso de multilayer switch en Intranet MAD:** Aunque se planteó implementar un switch de capa 3 en la zona MAD, no fue posible configurarlo correctamente en el entorno simulado. Por esta razón, se reemplazó por un switch de capa 2 convencional (SW_MAD), y se trasladó la funcionalidad de enrutamiento inter-VLAN al router R2_ESP, replicando una estrategia similar a la empleada en la zona BOG.
+
+* **No implementación de SNMP:** A pesar de estar previsto en los requerimientos, no se alcanzó a implementar el protocolo de gestión SNMP, ni se realizaron pruebas de monitoreo mediante operaciones get o set, debido a limitaciones de tiempo y priorización de otros componentes del proyecto.
+
+* **No implementación de la App Employee Tracker:** Aunque se definió la estructura lógica del sistema y se exploraron las herramientas necesarias, no se logró desarrollar ni probar una versión funcional de la aplicación de seguimiento por dificultades técnicas y falta de tiempo.
+
+Estas problemáticas representaron desafíos importantes, pero permitieron aplicar soluciones alternativas y reforzar el aprendizaje sobre la gestión de redes, priorización de tareas y resolución de problemas en escenarios reales.
 
 # App Employee Tracker
 
