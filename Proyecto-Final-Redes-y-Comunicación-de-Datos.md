@@ -5,6 +5,11 @@ Para la culminación del curso de Redes y Comunicación de Datos, se trabajó en
 
 El escenario propuesto abarca una empresa con oficinas en Bogotá y Madrid, que deben estar interconectadas de forma eficiente y segura a través de una red WAN. El desafío era que la red soportara servicios críticos como HTTP/HTTPS, DNS, SNMP, VPN IPsec y mecanismos para la transición hacia IPv6. Además de permitir el monitoreo en tiempo real de los empleados mediante tecnología Bluetooth y aplicaciones desarrolladas sobre sockets TCP.
 
+### Contribuciones de los Integrantes del Equipo
+**Sara Zuluaga:** Se encargó de la creación de las VLANs, la comunicación entre la Inter e Intra VLAN, la configuración del protocolo DHCP para asignar las direcciones de IPv6 a los PCs y de la creación de los DHCPv6 Pools en los routers.
+
+**Carlos Montaña:** Se encargó de la configuración de los servidores, la configuración del protocolo DNS para el dominio de la página web de la empresa y de la configuración de las Access Control List en el Router 1 (BOG) y el Router 2 (MAD).
+
 # Síntesis de la Metodología
 **Diseño de Red y Subneteo**
 
