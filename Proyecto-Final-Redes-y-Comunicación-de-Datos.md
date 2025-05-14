@@ -173,6 +173,9 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 ![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10GqJnZma8CgoD7GQLX3s0TIp6Z8xeYrycv2BSj)
 
 ### Verificacion de ACLs para Web Server
+
+Se configuraron para controlar el acceso a servicios según la ubicación y el perfil del usuario. Se impusieron restricciones como que los usuarios internos en Bogotá solo pueden acceder al servidor web por HTTPS (puerto 443) y los invitados acceden únicamente por HTTP (puerto 80). De esta forma, en Madrid los usuarios internos también acceden por HTTPS, y los invitados solo por HTTP.
+
 **Zona BOG**
 
 ![image](https://github.com/user-attachments/assets/9c897ee0-ed91-4659-9bd2-8a24ed278f3d)
