@@ -1,13 +1,40 @@
 # Proyecto Final - Redes y Comunicación de Datos
 Sara Zuluaga, Carlos Montaña, Martin Pereira
 
-## Introducción
+# Introducción
 Para la culminación del curso de Redes y Comunicación de Datos, se trabajó en una configuración e implementación de una red corporativa moderna simulada utilizando el programa Cisco Packet Tracer. El objetivo principal es integrar los conocimientos adquiridos durante el curso, tales como direccionamiento IPv4/IPv6, configuración de servicios de red, protocolos de enrutamiento, VLANs, listas de control de acceso (ACLs), y soluciones para monitoreo y seguimiento remoto de activos.
 
 El escenario propuesto abarca una empresa con oficinas en Bogotá y Madrid, que deben estar interconectadas de forma eficiente y segura a través de una red WAN. El desafío era que la red soportara servicios críticos como HTTP/HTTPS, DNS, SNMP, VPN IPsec y mecanismos para la transición hacia IPv6. Además de permitir el monitoreo en tiempo real de los empleados mediante tecnología Bluetooth y aplicaciones desarrolladas sobre sockets TCP.
 
+# Síntesis de la Metodología
+### Diseño de Red y Subneteo
+Se analizó la topología dada y se desarrolló el esquema de direccionamiento IPv4 e IPv6. Se definieron subredes específicas para cada zona (DMZ, INTRANET BOG, INTRANET MAD e INTERNET).
+
+### Montaje Físico y Cableado
+Se conectaron interfaces correctas entre routers, switches y PCs. Además, se creó una tabla con todos los conexiones de cableado para mayor facilidad. Se validó conectividad básica usando comandos ping.
+
+### Configuración de Dispositivos
+Se configuraron routers, switches capa 2 y capa 3, y servidores para soportar servicios de DHCP, DNS, HTTPs, VPN, ACLs, y túneles IPv6-over-IPv4. Las interfaces fueron asignadas, las VLANs definidas y los puertos asignados correctamente.
+
+### Verificación de Servicios
+Se probó funcionalidad de servicios como DHCPv6, resolución DNS con AAAA records, VPN IPsec, y protocolos de enrutamiento (OSPF).
+
+### Implementación de la Aplicación Employee Tracker
+Se desarrollaron 3 scripts en Python con sockets TCP:
+* PC4 (Tracker App): Genera coordenadas y estado de actividad.
+* Tracker Server (Relay): Recibe el mensaje y lo reenvía a PC7.
+* PC7 (Dashboard): Visualiza en tiempo real los mensajes del empleado.
+
+
+
+
+
+
+
+
+
 ## Desarrollo de Solución
-En esta topología se agrupan dispositivos por áreas funcionales (VLANs) y se interconectan por switches de capa 2 y 3. Se establecen enlaces troncales IEEE 802.1Q para permitir la comunicación inter-VLAN, y se utilizaron protocolos como OSPF y EIGRP para el enrutamiento dinámico y su redistribución.
+En esta topología se agrupan dispositivos por áreas funcionales (VLANs) y se interconectan por switches de capa 2 y 3. Se establecen enlaces troncales IEEE 802.1Q para permitir la comunicación inter-VLAN, y se utilizaron protocolos como OSPF para el enrutamiento dinámico y su redistribución.
 
 
 ![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10Gd80k4r6FEKHs7uGLg6SDibp58mlxcOJnPN2X)
