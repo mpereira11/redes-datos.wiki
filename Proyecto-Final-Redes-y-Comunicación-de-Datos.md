@@ -93,6 +93,13 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 ![image](https://github.com/user-attachments/assets/f5f07ed1-dc83-4ebc-a2b1-7be6564e04da)
 
+## Tablas de Direccionamiento
+**Zona Intranet BOG**
+
+![image](https://github.com/user-attachments/assets/90054708-b86e-4405-ac5c-bacd3cafdcc8)
+
+
+
 
 # Configuración de Dispositivos
 ### Switches
