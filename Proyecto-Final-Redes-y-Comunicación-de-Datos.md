@@ -98,6 +98,14 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 ![image](https://github.com/user-attachments/assets/90054708-b86e-4405-ac5c-bacd3cafdcc8)
 
+**Zona Intranet MAD**
+
+![image](https://github.com/user-attachments/assets/3940cf5a-c35d-43b8-89e1-4eb482b06b0c)
+
+**Zona DMZ**
+
+![image](https://github.com/user-attachments/assets/ea4eb90f-5008-4ef6-8718-7fabf8eed7d4)
+
 
 
 
