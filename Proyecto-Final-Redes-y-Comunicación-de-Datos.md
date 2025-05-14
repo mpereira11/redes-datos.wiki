@@ -202,6 +202,9 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 ![image](https://github.com/user-attachments/assets/a3007f6a-6462-4301-8148-895bdf99e16b)
 
+![image](https://github.com/user-attachments/assets/27e7bfd5-b149-43bb-8fed-c25cf7a75107)
+
+
 
 
 
