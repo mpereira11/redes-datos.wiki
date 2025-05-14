@@ -220,6 +220,8 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 # App Employee Tracker
 
+Durante el desarrollo del proyecto, no se logró completar la implementación funcional de la solución Employee Tracker, debido a limitaciones de tiempo y la complejidad técnica que implicaba el uso de sockets TCP para la comunicación entre aplicaciones distribuidas en la red. Aunque se estructuró la lógica general del sistema y se intentaron pruebas iniciales de conectividad, no fue posible finalizar una versión funcional que cumpliera con todos los requerimientos definidos en el enunciado del proyecto.
+
 
 
 
