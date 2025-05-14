@@ -1,5 +1,4 @@
-# Proyecto Final - Redes y Comunicación de Datos
-Sara Zuluaga, Carlos Montaña, Martin Pereira
+**Sara Zuluaga, Carlos Montaña, Martin Pereira**
 
 # Introducción
 Para la culminación del curso de Redes y Comunicación de Datos, se trabajó en una configuración e implementación de una red corporativa moderna simulada utilizando el programa Cisco Packet Tracer. El objetivo principal es integrar los conocimientos adquiridos durante el curso, tales como direccionamiento IPv4/IPv6, configuración de servicios de red, protocolos de enrutamiento, VLANs, listas de control de acceso (ACLs), y soluciones para monitoreo y seguimiento remoto de activos.
