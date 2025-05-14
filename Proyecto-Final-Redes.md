@@ -35,6 +35,43 @@ El diseño de la red corporativa propuesta incluye una variedad de dispositivos 
 
 ![image](https://github.com/user-attachments/assets/c08583b2-4c5b-4f95-bca4-e149daaf917c)
 
+La topología de red diseñada se encuentra segmentada en distintas zonas funcionales, cada una con roles definidos, políticas de seguridad específicas, direccionamiento propio y configuraciones personalizadas. Esto permite una arquitectura modular, escalable y segura que refleja escenarios empresariales reales.
+
+### Intranet BOG (IPv6)
+Aloja las estaciones de trabajo de los empleados en la sede principal (BOG).
+
+**Componentes**
+* PCs: PC1, PC2, PC3, PC4 (Tracker App)
+* Switches (2960): SW1_BOG, SW2_BOG, SW3_BOG
+* Router(2811): R1_BOG
+* Impresoras
+
+### Intranet MAD (IPv6)
+Aloja las estaciones de trabajo de los empleados en la sede de Madrid (MAD).
+
+**Componentes**
+
+* PCs: PC5, PC6, PC7 (Tracker Dashboard), PC8
+* Switches (2960): SW4_MAD, SW5_MAD, SW_MAD
+* Router (2811): R2_ESP
+* Impresoras
+
+### DMZ (Zona Desmilitarizada) - (IPv6)
+Aloja servidores públicos de la organización como Web Server, DNS Server y el servidor intermedio del sistema Tracker (Tracker Server). Esta zona está protegida por ACLs y acceso segmentado.
+
+**Componentes**
+
+* Servidores: Web Server, DNS Server, Tracker Server
+* Switches (2960): SW_DMZ
+* Router (2811): R1_BOG (interfaz conectada directamente a la DMZ)
+
+### Internet (IPv4)
+Conecta la sede principal (BOG) y la sede remota (MAD) mediante enlaces WAN. Permite la propagación de rutas mediante OSPFv2 y el establecimiento de túneles para la comunicación de direcciones IPv6 e IPv4.
+
+**Componentes**
+* Routers: R1_BOG, R2_ESP
+* Routers: ISP_BOG, ISP_NET, ISP_FL, ISP_ESP
+
 
 
 
