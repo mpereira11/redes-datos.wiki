@@ -236,52 +236,7 @@ Durante el desarrollo del proyecto, no se logró completar la implementación fu
 
 
 
-## Desarrollo de Solución
-En esta topología se agrupan dispositivos por áreas funcionales (VLANs) y se interconectan por switches de capa 2 y 3. Se establecen enlaces troncales IEEE 802.1Q para permitir la comunicación inter-VLAN, y se utilizaron protocolos como OSPF para el enrutamiento dinámico y su redistribución.
 
-
-> ![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10Gd80k4r6FEKHs7uGLg6SDibp58mlxcOJnPN2X)
-
-
-
-### Elementos de la Red
-* El diseño de la red corporativa propuesta incluye una variedad de dispositivos y servicios que trabajan de manera conjunta para ofrecer conectividad, seguridad y funcionalidad a los usuarios internos y externos. A continuación, se describen los elementos más relevantes y sus funciones dentro de la solución.
-
-**Dispositivos:**
-* Estos son los dispositivos presentes en la topología del proyecto.
-
-**Routers**
-* Los routers son dispositivos encargados de interconectar redes distintas y de enrutar paquetes de datos entre ellas. También fueron configurados para soportar protocolos de enrutamiento dinámico como OSPF o EIGRP, tanto para IPv4 como IPv6, además de participar en la configuración de túneles VPN IPsec para garantizar seguridad en la transmisión de datos sensibles.
-
-**Switches**
-* Los switches operan en el nivel de enlace de datos del modelo OSI y se encargan de interconectar dispositivos dentro de una misma red local (LAN), formando las distintas VLANs. Se utilizaron para segmentar la red corporativa en áreas lógicas como administración, invitados, recursos humanos, etc., lo cual mejora la seguridad y eficiencia del tráfico.
-
-**Servidor Web**
-* Este servidor aloja una página web personalizada con un nombre de dominio gestionado por un servidor DNS interno. Se configuraron ACLs para permitir el acceso desde distintas VLANs solo a través del protocolo autorizado (HTTP o HTTPS) según el rol del usuario. La ubicación de 3 de los 4 dispositivos en la zona DMZ asegura que se pueda acceder desde el exterior sin comprometer la seguridad de la red interna.
-
-**Servidor DNS**
-* Es el encargado de resolver nombres de dominio a direcciones IP dentro de la red simulada. La configuración DNS es esencial para permitir que los dispositivos accedan a servicios web utilizando URLs amigables y no direcciones IP.
-
-**Servidor Tracker**
-* Ubicado también en la DMZ, este servidor ejecuta la aplicación Tracker Relay, la cual recibe paquetes de localización enviados desde la Tracker App instalada en un PC de la sede Bogotá. Su función es reenviar estos datos al Tracker Dashboard ubicado en la sede Madrid. Este componente centraliza el seguimiento de empleados usando tecnología Bluetooth simulada.
-
-**PCs**
-* Estos dispositivos representan a los usuarios finales. El PC4 en la sede de Bogotá, ejecuta la aplicación Tracker App, que simula la detección de beacons BLE (Bluetooth Low Energy) y el envío de datos por sockets TCP. Y el PC7 en la sede de Madrid, ejecuta la Tracker Dashboard, que visualiza la ubicación y nivel de actividad de los empleados.
-
-### Servicios y Configuraciones
-**Esquema de Direccionamiento IPv4 e IPv6**
-* Se diseñó un esquema dual-stack que permite la coexistencia y transición entre IPv4 e IPv6. Donde para IPv4 se utilizaron bloques privados con segmentación por VLAN (subneteo) y direcciones estáticas o dinámicas según el rol del dispositivo. Y para IPv6 se aplicaron prefijos específicos por segmento de red con asignación automática mediante SLAAC (Stateless Address Autoconfiguration) y DHCPv6 donde fue necesario.
-
-**VLANs y Troncales**
-* Se implementó una segmentación lógica de la red mediante VLANs, lo que permitió separar grupos de usuarios por funciones, aumentar la seguridad interna y reducir el dominio de broadcast.
-
-**Enrutamiento Inter-VLAN**
-* Se hizo uso de protocolos como:
-- OSPFv2: Es un protocolo de enrutamiento de estado de enlace diseñado para redes IPv4 que calcula la ruta más corta usando el algoritmo de Dijkstra y también organiza la red en áreas jerárquicas para mejorar el rendimiento y escalabilidad.
-- EIGRP: Es un protocolo de enrutamiento que usa características tanto de vector distancia como de estado de enlace y mantiene una tabla con las mejores rutas y rutas de respaldo.
-
-**Listas de Control de Acceso (ACLs)**
-* Se configuraron para controlar el acceso a servicios según la ubicación y el perfil del usuario. Se impusieron restricciones como que los usuarios internos en Bogotá solo pueden acceder al servidor web por HTTPS (puerto 443) y los invitados acceden únicamente por HTTP (puerto 80). De esta forma, en Madrid los usuarios internos también acceden por HTTPS, y los invitados solo por HTTP.
 
 
 
