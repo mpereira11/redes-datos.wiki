@@ -94,6 +94,30 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 ![image](https://github.com/user-attachments/assets/f5f07ed1-dc83-4ebc-a2b1-7be6564e04da)
 
 
+# Configuración de Dispositivos
+### Switches
+
+[SW1#show running-config.txt](https://github.com/user-attachments/files/20207460/SW1.show.running-config.txt)
+[SW2#show running-config.txt](https://github.com/user-attachments/files/20207497/SW2.show.running-config.txt)
+[SW3#show running-config.txt](https://github.com/user-attachments/files/20207551/SW3.show.running-config.txt)
+
+### Routers
+
+### Servidores
+
+
+
+# Verificaciones de conectividad y red
+
+
+# Problematicas presentadas
+
+
+
+# App Employee Tracker
+
+
+
 
 
 
