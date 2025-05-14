@@ -196,6 +196,9 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 ![image](https://github.com/user-attachments/assets/7c1ee790-d2c0-4262-afa2-d3171a333926)
 
+### Tunel IPv6 - IPv4
+
+![image](https://github.com/user-attachments/assets/cf9982af-914b-4006-8202-a83bfc4825f3)
 
 
 
