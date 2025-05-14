@@ -158,11 +158,19 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 # Verificaciones de conectividad y red
 
+### Configuración de Interfaces Router 1 (BOG)
+
+![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10GvaXOHRbsZe0mX1DENzYg9P3QibKrACkJ6qIf)
+
 ### Verificacion de comunicación VLAN, Inter-VLAN, Interzona
 
 ![image](https://github.com/user-attachments/assets/4dd89348-13ba-46a7-a6d4-a88d58d06c25)
 
 ![image](https://github.com/user-attachments/assets/a363f489-4c94-499b-9f45-4f767ae8a0f2)
+
+### Configuración ACLs Router 1 (BOG)
+
+![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10GqJnZma8CgoD7GQLX3s0TIp6Z8xeYrycv2BSj)
 
 ### Verificacion de ACLs para Web Server
 **Zona BOG**
