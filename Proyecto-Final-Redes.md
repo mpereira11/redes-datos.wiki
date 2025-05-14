@@ -37,6 +37,8 @@ El diseño de la red corporativa propuesta incluye una variedad de dispositivos 
 
 La topología de red diseñada se encuentra segmentada en distintas zonas funcionales, cada una con roles definidos, políticas de seguridad específicas, direccionamiento propio y configuraciones personalizadas. Esto permite una arquitectura modular, escalable y segura que refleja escenarios empresariales reales.
 
+## Descripción general por Zona
+
 ### Intranet BOG (IPv6)
 Aloja las estaciones de trabajo de los empleados en la sede principal (BOG).
 
@@ -73,6 +75,12 @@ Conecta la sede principal (BOG) y la sede remota (MAD) mediante enlaces WAN. Per
 * Routers: R1_BOG, R2_ESP
 * Routers: ISP_BOG, ISP_NET, ISP_FL, ISP_ESP
 
+## Tabla de VLANs
+Tanto la zona de Intranet BOG, como la zona de Intranet MAD tienen las mismas 4 VLANs en cuanto a nombre, sin embargo cada una de ellas tiene diferentes IP address space dependiendo de la zona. 
+
+**VLANs**
+
+![image](https://github.com/user-attachments/assets/3d69a4b6-0bd5-4a41-8a5d-de2746947d05)
 
 
 
