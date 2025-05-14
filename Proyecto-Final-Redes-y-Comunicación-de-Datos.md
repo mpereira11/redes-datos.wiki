@@ -109,11 +109,25 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 [SW5#show running-config.txt](https://github.com/user-attachments/files/20207662/SW5.show.running-config.txt)
 
-
 ### Routers
+
+[R1_BOG#show running-config.txt](https://github.com/user-attachments/files/20207757/R1_BOG.show.running-config.txt)
+
+[R2_ESP#show running-config.txt](https://github.com/user-attachments/files/20207803/R2_ESP.show.running-config.txt)
+
+[ISP_BOG#show running-config.txt](https://github.com/user-attachments/files/20207828/ISP_BOG.show.running-config.txt)
+
+[ISP_NET#show running-config.txt](https://github.com/user-attachments/files/20207857/ISP_NET.show.running-config.txt)
+
+[ISP_FL#show running-config.txt](https://github.com/user-attachments/files/20207887/ISP_FL.show.running-config.txt)
+
+[ISP_ESP#show running-config.txt](https://github.com/user-attachments/files/20207900/ISP_ESP.show.running-config.txt)
+
+
 
 
 ### Servidores
+
 
 
 
