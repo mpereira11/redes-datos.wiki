@@ -98,10 +98,20 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 ### Switches
 
 [SW1#show running-config.txt](https://github.com/user-attachments/files/20207460/SW1.show.running-config.txt)
+
 [SW2#show running-config.txt](https://github.com/user-attachments/files/20207497/SW2.show.running-config.txt)
+
 [SW3#show running-config.txt](https://github.com/user-attachments/files/20207551/SW3.show.running-config.txt)
 
+[SW_MAD#show running-config.txt](https://github.com/user-attachments/files/20207604/SW_MAD.show.running-config.txt)
+
+[SW4#show running-config.txt](https://github.com/user-attachments/files/20207631/SW4.show.running-config.txt)
+
+[SW5#show running-config.txt](https://github.com/user-attachments/files/20207662/SW5.show.running-config.txt)
+
+
 ### Routers
+
 
 ### Servidores
 
