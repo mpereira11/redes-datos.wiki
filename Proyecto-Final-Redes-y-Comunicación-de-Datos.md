@@ -10,6 +10,8 @@ El escenario propuesto abarca una empresa con oficinas en Bogotá y Madrid, que 
 
 **Carlos Montaña:** Se encargó de la configuración de los servidores, la configuración del protocolo DNS para el dominio de la página web de la empresa y de la configuración de las Access Control List en el Router 1 (BOG) y el Router 2 (MAD).
 
+**Martín Pereira:** Se encargó de la realización del montaje de la topología, de la tabla de direccionamiento, la configuración del tunneling IPv6-IPv4, y de configurar el protocolo OSPF.
+
 # Síntesis de la Metodología
 **Diseño de Red y Subneteo**
 
