@@ -178,6 +178,17 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 ![image](https://github.com/user-attachments/assets/a43feb99-5875-45b6-a4df-fc254edbb033)
 
 
+### Comprobación de rutas y OSPF
+
+**R1_BOG**
+
+![image](https://github.com/user-attachments/assets/8d754c42-f45e-4769-808f-74172d9884af)
+
+**R2_ESP**
+
+![image](https://github.com/user-attachments/assets/7c1ee790-d2c0-4262-afa2-d3171a333926)
+
+
 
 
 
