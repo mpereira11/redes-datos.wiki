@@ -123,13 +123,23 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 [ISP_ESP#show running-config.txt](https://github.com/user-attachments/files/20207900/ISP_ESP.show.running-config.txt)
 
-
-
-
 ### Servidores
 
+**Web Server**
 
+![image](https://github.com/user-attachments/assets/f02a7222-7d53-41ef-92b0-852e052aba36)
 
+![image](https://github.com/user-attachments/assets/7de937b6-8bc0-4741-88a3-609d3b5d852c)
+
+**DNS Server**
+
+![image](https://github.com/user-attachments/assets/b13cb769-0306-47c6-805b-5bebd79be0b8)
+
+![image](https://github.com/user-attachments/assets/a1a4176f-dd3b-45f8-a2bc-b45dc94c1156)
+
+**Tracker Server**
+
+![image](https://github.com/user-attachments/assets/6ec9493d-e285-402e-93ff-5d9afd0fd88b)
 
 # Verificaciones de conectividad y red
 
