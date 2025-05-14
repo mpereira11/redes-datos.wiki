@@ -82,6 +82,20 @@ Tanto la zona de Intranet BOG, como la zona de Intranet MAD tienen las mismas 4 
 
 ![image](https://github.com/user-attachments/assets/3d69a4b6-0bd5-4a41-8a5d-de2746947d05)
 
+## Conexiones Cableado
+Se creo una tabla para tener con mayor facilidad información acerca de cuales son las conexiones entre los dispositivos y principalmente sus respectivas interfaces. Estos es importante tenerlo documentado ya que para poder realizar una correcta configuración de los dispositivos es necesario saber cual es la interfaz conectada.
+
+![image](https://github.com/user-attachments/assets/4f6c770e-1b81-4824-bb3e-b94142c8660c)
+
+![image](https://github.com/user-attachments/assets/e2489dee-ff25-4d4e-a00f-21e9eba53acc)
+
+![image](https://github.com/user-attachments/assets/291d7a25-4e88-4556-be7e-527530eaba83)
+
+![image](https://github.com/user-attachments/assets/f5f07ed1-dc83-4ebc-a2b1-7be6564e04da)
+
+
+
+
 
 
 
