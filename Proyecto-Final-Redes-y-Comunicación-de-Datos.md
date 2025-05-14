@@ -158,6 +158,33 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 # Verificaciones de conectividad y red
 
+### Verificacion de comunicación VLAN, Inter-VLAN, Interzona
+
+![image](https://github.com/user-attachments/assets/4dd89348-13ba-46a7-a6d4-a88d58d06c25)
+
+![image](https://github.com/user-attachments/assets/a363f489-4c94-499b-9f45-4f767ae8a0f2)
+
+### Verificacion de ACLs para Web Server
+**Zona BOG**
+
+![image](https://github.com/user-attachments/assets/9c897ee0-ed91-4659-9bd2-8a24ed278f3d)
+
+![image](https://github.com/user-attachments/assets/8542e1cc-8a91-4e8a-ae43-156e184ab899)
+
+**Zona MAD**
+
+![image](https://github.com/user-attachments/assets/563d0cb4-ec27-4137-be3f-1fc00a97e4ff)
+
+![image](https://github.com/user-attachments/assets/a43feb99-5875-45b6-a4df-fc254edbb033)
+
+
+
+
+
+
+
+
+
 
 # Problematicas presentadas
 
