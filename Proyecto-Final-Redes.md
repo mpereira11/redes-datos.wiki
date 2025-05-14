@@ -45,6 +45,7 @@ Aloja las estaciones de trabajo de los empleados en la sede principal (BOG).
 * Switches (2960): SW1_BOG, SW2_BOG, SW3_BOG
 * Router(2811): R1_BOG
 * Impresoras
+* Servidor: DHCP_Server
 
 ### Intranet MAD (IPv6)
 Aloja las estaciones de trabajo de los empleados en la sede de Madrid (MAD).
