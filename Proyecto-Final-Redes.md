@@ -6,19 +6,24 @@ Para la culminación del curso de Redes y Comunicación de Datos, se trabajó en
 El escenario propuesto abarca una empresa con oficinas en Bogotá y Madrid, que deben estar interconectadas de forma eficiente y segura a través de una red WAN. El desafío era que la red soportara servicios críticos como HTTP/HTTPS, DNS, SNMP, VPN IPsec y mecanismos para la transición hacia IPv6. Además de permitir el monitoreo en tiempo real de los empleados mediante tecnología Bluetooth y aplicaciones desarrolladas sobre sockets TCP.
 
 # Síntesis de la Metodología
-### Diseño de Red y Subneteo
+**Diseño de Red y Subneteo**
+
 Se analizó la topología dada y se desarrolló el esquema de direccionamiento IPv4 e IPv6. Se definieron subredes específicas para cada zona (DMZ, INTRANET BOG, INTRANET MAD e INTERNET).
 
-### Montaje Físico y Cableado
+**Montaje Físico y Cableado**
+
 Se conectaron interfaces correctas entre routers, switches y PCs. Además, se creó una tabla con todos los conexiones de cableado para mayor facilidad. Se validó conectividad básica usando comandos ping.
 
-### Configuración de Dispositivos
+**Configuración de Dispositivos**
+
 Se configuraron routers, switches capa 2 y capa 3, y servidores para soportar servicios de DHCP, DNS, HTTPs, VPN, ACLs, y túneles IPv6-over-IPv4. Las interfaces fueron asignadas, las VLANs definidas y los puertos asignados correctamente.
 
-### Verificación de Servicios
+**Verificación de Servicios**
+
 Se probó funcionalidad de servicios como DHCPv6, resolución DNS con AAAA records, VPN IPsec, y protocolos de enrutamiento (OSPF).
 
-### Implementación de la Aplicación Employee Tracker
+**Implementación de la Aplicación Employee Tracker**
+
 Se desarrollaron 3 scripts en Python con sockets TCP:
 * PC4 (Tracker App): Genera coordenadas y estado de actividad.
 * Tracker Server (Relay): Recibe el mensaje y lo reenvía a PC7.
