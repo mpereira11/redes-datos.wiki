@@ -164,6 +164,8 @@ Se creo una tabla para tener con mayor facilidad información acerca de cuales s
 
 ### Verificacion de comunicación VLAN, Inter-VLAN, Interzona
 
+Se implementó una segmentación lógica de la red mediante VLANs, lo que permitió separar grupos de usuarios por funciones, aumentar la seguridad interna y reducir el dominio de broadcast.
+
 ![image](https://github.com/user-attachments/assets/4dd89348-13ba-46a7-a6d4-a88d58d06c25)
 
 ![image](https://github.com/user-attachments/assets/a363f489-4c94-499b-9f45-4f767ae8a0f2)
