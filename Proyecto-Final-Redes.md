@@ -30,6 +30,10 @@ Se desarrollaron 3 scripts en Python con sockets TCP:
 * PC7 (Dashboard): Visualiza en tiempo real los mensajes del empleado.
 
 
+# Diseño estructurado de topología
+El diseño de la red corporativa propuesta incluye una variedad de dispositivos y servicios que trabajan de manera conjunta para ofrecer conectividad, seguridad y funcionalidad a los usuarios internos y externos. A continuación, se describen los elementos más relevantes y sus funciones dentro de la solución.
+
+![image](https://github.com/user-attachments/assets/c08583b2-4c5b-4f95-bca4-e149daaf917c)
 
 
 
@@ -41,7 +45,7 @@ Se desarrollaron 3 scripts en Python con sockets TCP:
 En esta topología se agrupan dispositivos por áreas funcionales (VLANs) y se interconectan por switches de capa 2 y 3. Se establecen enlaces troncales IEEE 802.1Q para permitir la comunicación inter-VLAN, y se utilizaron protocolos como OSPF para el enrutamiento dinámico y su redistribución.
 
 
-![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10Gd80k4r6FEKHs7uGLg6SDibp58mlxcOJnPN2X)
+> ![image](https://hdiew0w560.ufs.sh/f/KiaKC5IYb10Gd80k4r6FEKHs7uGLg6SDibp58mlxcOJnPN2X)
 
 
 
